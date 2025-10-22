@@ -1,0 +1,22 @@
+2025-10-20 22:02:32 - AuthorCountryChart - INFO - Generating interactive world heatmap from 30 articles
+2025-10-20 22:02:32 - AuthorCountryChart - INFO - Final country distribution: 17 countries
+2025-10-20 22:02:32 - AuthorCountryChart - INFO -   - United States: 316 authors
+2025-10-20 22:02:32 - AuthorCountryChart - INFO -   - China: 29 authors
+2025-10-20 22:02:32 - AuthorCountryChart - INFO -   - United Kingdom: 14 authors
+2025-10-20 22:02:32 - AuthorCountryChart - INFO -   - France: 11 authors
+2025-10-20 22:02:32 - AuthorCountryChart - INFO -   - Germany: 9 authors
+2025-10-20 22:02:32 - AuthorCountryChart - INFO -   - Canada: 8 authors
+2025-10-20 22:02:32 - AuthorCountryChart - INFO -   - Japan: 6 authors
+2025-10-20 22:02:32 - AuthorCountryChart - INFO -   - India: 5 authors
+2025-10-20 22:02:32 - AuthorCountryChart - INFO -   - Switzerland: 4 authors
+2025-10-20 22:02:32 - AuthorCountryChart - INFO -   - Australia: 3 authors
+2025-10-20 22:02:32 - AuthorCountryChart - INFO -   - Brazil: 2 authors
+2025-10-20 22:02:32 - AuthorCountryChart - INFO -   - South Korea: 2 authors
+2025-10-20 22:02:32 - AuthorCountryChart - INFO -   - Spain: 1 authors
+2025-10-20 22:02:32 - AuthorCountryChart - INFO -   - Sweden: 1 authors
+2025-10-20 22:02:32 - AuthorCountryChart - INFO -   - Netherlands: 1 authors
+2025-10-20 22:02:32 - AuthorCountryChart - INFO -   - Singapore: 1 authors
+2025-10-20 22:02:32 - AuthorCountryChart - INFO -   - Italy: 1 authors
+2025-10-20 22:02:32 - AuthorCountryChart - INFO - Interactive world heatmap saved: authors_by_country_world_heatmap.html
+2025-10-20 22:02:32 - AuthorCountryChart - INFO - Countries mapped: 17
+2025-10-20 22:02:32 - AuthorCountryChart - INFO - Total authors: 414

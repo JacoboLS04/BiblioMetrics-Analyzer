@@ -1,0 +1,53 @@
+{
+  "requirement": "RF5 - Visualizaciones",
+  "timestamp": "2025-10-20T22:02:32.646182",
+  "summary": {
+    "total_visualizations": 13,
+    "maps_generated": 3,
+    "charts_generated": 4,
+    "dendrograms_generated": 3,
+    "reports_generated": 1
+  },
+  "visualization_categories": {
+    "maps": [
+      "geographic_heatmap_first_authors_simple.png",
+      "similarity_matrix_heatmap.png",
+      "authors_by_country_world_heatmap.html"
+    ],
+    "charts": [
+      "algorithm_comparison_chart_real_data.png",
+      "clustering_quality_analysis.png",
+      "comprehensive_dashboard.png",
+      "most_frequent_terms_real.png"
+    ],
+    "dendrograms": [
+      "dendrogram_single_linkage.png",
+      "dendrogram_complete_linkage.png",
+      "dendrogram_average_linkage.png"
+    ],
+    "wordclouds": [
+      "dynamic_wordcloud.png"
+    ],
+    "timelines": [
+      "temporal_timeline_by_journal.png"
+    ],
+    "reports": [
+      "required_charts_export_20251020_220224.pdf"
+    ]
+  },
+  "all_files": [
+    "dendrogram_single_linkage.png",
+    "dendrogram_complete_linkage.png",
+    "dendrogram_average_linkage.png",
+    "geographic_heatmap_first_authors_simple.png",
+    "dynamic_wordcloud.png",
+    "temporal_timeline_by_journal.png",
+    "required_charts_export_20251020_220224.pdf",
+    "similarity_matrix_heatmap.png",
+    "algorithm_comparison_chart_real_data.png",
+    "clustering_quality_analysis.png",
+    "comprehensive_dashboard.png",
+    "most_frequent_terms_real.png",
+    "authors_by_country_world_heatmap.html"
+  ]
+}

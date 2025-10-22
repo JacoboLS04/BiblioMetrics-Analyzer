@@ -1,0 +1,8 @@
+2025-10-20 22:01:54 - AISimilarity - INFO - ✓ Sentence-BERT model loaded
+2025-10-20 22:01:58 - AISimilarity - WARNING - OpenAI initialization failed: Client.__init__() got an unexpected keyword argument 'proxies'
+2025-10-20 22:01:59 - AISimilarity - WARNING - OpenAI API key not available, using fallback
+2025-10-20 22:02:02 - AISimilarity - WARNING - OpenAI API key not available, using fallback
+2025-10-20 22:02:06 - AISimilarity - WARNING - OpenAI API key not available, using fallback
+2025-10-20 22:02:09 - AISimilarity - WARNING - OpenAI API key not available, using fallback
+2025-10-20 22:02:12 - AISimilarity - WARNING - OpenAI API key not available, using fallback
+2025-10-20 22:02:15 - AISimilarity - WARNING - OpenAI API key not available, using fallback

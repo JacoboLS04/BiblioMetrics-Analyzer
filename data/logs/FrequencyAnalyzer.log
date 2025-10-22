@@ -1,0 +1,8 @@
+2025-10-20 22:02:17 - FrequencyAnalyzer - INFO - Starting frequency analysis for category: Terms related to: IA
+2025-10-20 22:02:17 - FrequencyAnalyzer - INFO - Analyzing 30 articles with 15 predefined terms
+2025-10-20 22:02:17 - FrequencyAnalyzer - INFO - Extracted 29 valid abstracts for analysis
+2025-10-20 22:02:17 - FrequencyAnalyzer - INFO - Analyzing predefined terms frequency...
+2025-10-20 22:02:17 - FrequencyAnalyzer - INFO -   Found 'machine learning': 3 occurrences
+2025-10-20 22:02:17 - FrequencyAnalyzer - INFO - Extracting new keywords using multiple techniques...
+2025-10-20 22:02:18 - FrequencyAnalyzer - INFO - Extracted 0 valid new terms
+2025-10-20 22:02:18 - FrequencyAnalyzer - INFO - ✓ Analysis completed: 1 predefined terms found, 0 new terms extracted

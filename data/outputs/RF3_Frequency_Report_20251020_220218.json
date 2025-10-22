@@ -1,0 +1,20 @@
+{
+  "requirement": "RF3 - Análisis de Frecuencia",
+  "timestamp": "2025-10-20T22:02:18.077569",
+  "summary": {
+    "category": "Terms related to: IA",
+    "processed_abstracts": 29,
+    "predefined_terms_found": 1,
+    "new_terms_extracted": 0,
+    "overall_precision": 0.0
+  },
+  "predefined_frequencies": {
+    "Machine Learning": 3
+  },
+  "extracted_terms": [],
+  "precision_metrics": {
+    "average_relevance": 0.0,
+    "semantic_similarity": 0.0,
+    "coverage_score": 0.0
+  }
+}

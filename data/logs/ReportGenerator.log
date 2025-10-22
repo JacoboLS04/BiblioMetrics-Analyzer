@@ -1,0 +1,9 @@
+2025-10-20 22:01:14 - ReportGenerator - INFO - Generating RF1 report...
+2025-10-20 22:01:14 - ReportGenerator - INFO - ✓ RF1 report generated: RF1_Scraping_Report_20251020_220114.json
+2025-10-20 22:01:14 - ReportGenerator - INFO - ✓ RF1 text report: RF1_Scraping_Report_20251020_220114.txt
+2025-10-20 22:02:17 - ReportGenerator - INFO - ✓ RF2 Report saved: RF2_Similarity_Report_20251020_220217.json
+2025-10-20 22:02:18 - ReportGenerator - INFO - ✓ RF3 Report saved: RF3_Frequency_Report_20251020_220218.json
+2025-10-20 22:02:21 - ReportGenerator - INFO - ✓ RF4 Report saved: RF4_Clustering_Report_20251020_220221.json
+2025-10-20 22:02:32 - ReportGenerator - INFO - ✓ RF5 Report saved: RF5_Visualization_Report_20251020_220232.json
+2025-10-20 22:02:32 - ReportGenerator - INFO - ✓ Readable summary saved: C:\Users\jacoh\Desktop\UNIVERSIDAD 2025-2\PROYECTO ANALISIS FINAL V\data\outputs\RF6_Master_Report_20251020_220232.txt
+2025-10-20 22:02:32 - ReportGenerator - INFO - ✓ RF6 Master Report saved: RF6_Master_Report_20251020_220232.json

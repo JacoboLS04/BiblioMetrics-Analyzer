@@ -1,0 +1,76 @@
+2025-10-20 22:00:44 - RealAcademicScraper - INFO - Starting REAL multi-source scraping for: 'IA'
+2025-10-20 22:00:44 - RealAcademicScraper - INFO - REAL ArXiv scraping for query: 'IA' (requesting 10 results)
+2025-10-20 22:00:45 - RealAcademicScraper - INFO - REAL article extracted: Average Spectral Properties of Type Ia Supernova H... (relevance: 1.00)
+2025-10-20 22:00:45 - RealAcademicScraper - INFO - REAL article extracted: Observations of Type Ia Supernovae, and Challenges... (relevance: 1.00)
+2025-10-20 22:00:45 - RealAcademicScraper - INFO - REAL article extracted: The Progenitors of Type Ia Supernovae... (relevance: 1.00)
+2025-10-20 22:00:45 - RealAcademicScraper - INFO - REAL article extracted: Intrinsic color diversity of nearby type Ia supern... (relevance: 1.00)
+2025-10-20 22:00:45 - RealAcademicScraper - INFO - REAL article extracted: Reconstructing the weak lensing magnification dist... (relevance: 1.00)
+2025-10-20 22:00:45 - RealAcademicScraper - INFO - REAL article extracted: Surface Radioactivity or Interactions? Multiple Or... (relevance: 1.00)
+2025-10-20 22:00:45 - RealAcademicScraper - INFO - REAL article extracted: Prompt Ia Supernovae Are Significantly Delayed... (relevance: 1.00)
+2025-10-20 22:00:45 - RealAcademicScraper - INFO - REAL article extracted: Search For Type Ia Supernova NUV-Optical Subclasse... (relevance: 1.00)
+2025-10-20 22:00:45 - RealAcademicScraper - INFO - REAL article extracted: The Relation Between Ejecta Velocity, Intrinsic Co... (relevance: 1.00)
+2025-10-20 22:00:45 - RealAcademicScraper - INFO - REAL article extracted: High-Velocity Type Ia Supernova Has a Unique Host ... (relevance: 1.00)
+2025-10-20 22:00:45 - RealAcademicScraper - INFO - ✓ ArXiv REAL scraping completed: 10 articles (requested: 10)
+2025-10-20 22:00:47 - RealAcademicScraper - INFO - REAL Semantic Scholar scraping for query: 'IA' (requesting 10 results)
+2025-10-20 22:00:49 - RealAcademicScraper - INFO - REAL article extracted: The Dark Energy Survey: Cosmology Results with ∼15... (relevance: 1.00)
+2025-10-20 22:00:49 - RealAcademicScraper - INFO - REAL article extracted: Comparison of Beck Depression Inventories -IA and ... (relevance: 1.00)
+2025-10-20 22:00:49 - RealAcademicScraper - INFO - REAL article extracted: The Complete Light-curve Sample of Spectroscopical... (relevance: 1.00)
+2025-10-20 22:00:49 - RealAcademicScraper - INFO - REAL article extracted: Type Ia Supernova Explosions in Binary Systems: A ... (relevance: 1.00)
+2025-10-20 22:00:49 - RealAcademicScraper - INFO - REAL article extracted: On the Hubble Constant Tension in the SNe Ia Panth... (relevance: 1.00)
+2025-10-20 22:00:49 - RealAcademicScraper - INFO - REAL article extracted: Artificial Intelligence (AI) or Intelligence Augme... (relevance: 1.00)
+2025-10-20 22:00:49 - RealAcademicScraper - INFO - REAL article extracted: Hubble Space Telescope Observations of Mira Variab... (relevance: 1.00)
+2025-10-20 22:00:49 - RealAcademicScraper - INFO - REAL article extracted: First cosmological results using Type Ia supernova... (relevance: 1.00)
+2025-10-20 22:00:49 - RealAcademicScraper - INFO - REAL article extracted: New Hubble Space Telescope Discoveries of Type Ia ... (relevance: 1.00)
+2025-10-20 22:00:49 - RealAcademicScraper - INFO - REAL article extracted: Intel ® 64 and IA-32 Architectures Software Develo... (relevance: 1.00)
+2025-10-20 22:00:49 - RealAcademicScraper - INFO - ✓ Semantic Scholar REAL scraping completed: 10 articles (requested: 10)
+2025-10-20 22:00:51 - RealAcademicScraper - INFO - REAL CrossRef scraping for query: 'IA'
+2025-10-20 22:00:52 - RealAcademicScraper - INFO - REAL article extracted: Identification of Unknown Parameters and Orders vi...
+2025-10-20 22:00:52 - RealAcademicScraper - INFO - REAL article extracted: A realist evaluation of the implementation of a na...
+2025-10-20 22:00:52 - RealAcademicScraper - INFO - REAL article extracted: Abstract IA-19: Deconstructing metastasis...
+2025-10-20 22:00:52 - RealAcademicScraper - INFO - REAL article extracted: Nueva genética y gen-IA, ¿el status processualis c...
+2025-10-20 22:00:52 - RealAcademicScraper - INFO - REAL article extracted: EVIDENCE FOR THE PRESENCE OF AN Ia MOLECULE DETERM...
+2025-10-20 22:00:52 - RealAcademicScraper - INFO - REAL article extracted: Abstract IA-01: Targeting autophagy in pancreatic ...
+2025-10-20 22:00:52 - RealAcademicScraper - INFO - REAL article extracted: Abstract IA-05: Targeting KRAS for pancreatic canc...
+2025-10-20 22:00:52 - RealAcademicScraper - INFO - REAL article extracted: Abstract IA-12: Precision oncology for pancreatic ...
+2025-10-20 22:00:52 - RealAcademicScraper - INFO - REAL article extracted: No title...
+2025-10-20 22:00:52 - RealAcademicScraper - INFO - REAL article extracted: Abstract IA-09: The end of perpetual chemotherapy?...
+2025-10-20 22:00:52 - RealAcademicScraper - INFO - ✓ CrossRef REAL scraping completed: 10 articles
+2025-10-20 22:00:52 - RealAcademicScraper - INFO - ✓ REAL multi-source scraping completed: 30 total articles
+2025-10-20 22:01:07 - RealAcademicScraper - INFO - Starting REAL multi-source scraping for: 'IA'
+2025-10-20 22:01:07 - RealAcademicScraper - INFO - REAL ArXiv scraping for query: 'IA' (requesting 10 results)
+2025-10-20 22:01:08 - RealAcademicScraper - INFO - REAL article extracted: Average Spectral Properties of Type Ia Supernova H... (relevance: 1.00)
+2025-10-20 22:01:08 - RealAcademicScraper - INFO - REAL article extracted: Observations of Type Ia Supernovae, and Challenges... (relevance: 1.00)
+2025-10-20 22:01:08 - RealAcademicScraper - INFO - REAL article extracted: The Progenitors of Type Ia Supernovae... (relevance: 1.00)
+2025-10-20 22:01:08 - RealAcademicScraper - INFO - REAL article extracted: Intrinsic color diversity of nearby type Ia supern... (relevance: 1.00)
+2025-10-20 22:01:08 - RealAcademicScraper - INFO - REAL article extracted: Reconstructing the weak lensing magnification dist... (relevance: 1.00)
+2025-10-20 22:01:08 - RealAcademicScraper - INFO - REAL article extracted: Surface Radioactivity or Interactions? Multiple Or... (relevance: 1.00)
+2025-10-20 22:01:08 - RealAcademicScraper - INFO - REAL article extracted: Prompt Ia Supernovae Are Significantly Delayed... (relevance: 1.00)
+2025-10-20 22:01:08 - RealAcademicScraper - INFO - REAL article extracted: Search For Type Ia Supernova NUV-Optical Subclasse... (relevance: 1.00)
+2025-10-20 22:01:08 - RealAcademicScraper - INFO - REAL article extracted: The Relation Between Ejecta Velocity, Intrinsic Co... (relevance: 1.00)
+2025-10-20 22:01:08 - RealAcademicScraper - INFO - REAL article extracted: High-Velocity Type Ia Supernova Has a Unique Host ... (relevance: 1.00)
+2025-10-20 22:01:08 - RealAcademicScraper - INFO - ✓ ArXiv REAL scraping completed: 10 articles (requested: 10)
+2025-10-20 22:01:10 - RealAcademicScraper - INFO - REAL Semantic Scholar scraping for query: 'IA' (requesting 10 results)
+2025-10-20 22:01:11 - RealAcademicScraper - INFO - REAL article extracted: The Dark Energy Survey: Cosmology Results with ∼15... (relevance: 1.00)
+2025-10-20 22:01:11 - RealAcademicScraper - INFO - REAL article extracted: Comparison of Beck Depression Inventories -IA and ... (relevance: 1.00)
+2025-10-20 22:01:11 - RealAcademicScraper - INFO - REAL article extracted: The Complete Light-curve Sample of Spectroscopical... (relevance: 1.00)
+2025-10-20 22:01:11 - RealAcademicScraper - INFO - REAL article extracted: Type Ia Supernova Explosions in Binary Systems: A ... (relevance: 1.00)
+2025-10-20 22:01:11 - RealAcademicScraper - INFO - REAL article extracted: On the Hubble Constant Tension in the SNe Ia Panth... (relevance: 1.00)
+2025-10-20 22:01:11 - RealAcademicScraper - INFO - REAL article extracted: Artificial Intelligence (AI) or Intelligence Augme... (relevance: 1.00)
+2025-10-20 22:01:11 - RealAcademicScraper - INFO - REAL article extracted: Hubble Space Telescope Observations of Mira Variab... (relevance: 1.00)
+2025-10-20 22:01:11 - RealAcademicScraper - INFO - REAL article extracted: First cosmological results using Type Ia supernova... (relevance: 1.00)
+2025-10-20 22:01:11 - RealAcademicScraper - INFO - REAL article extracted: New Hubble Space Telescope Discoveries of Type Ia ... (relevance: 1.00)
+2025-10-20 22:01:11 - RealAcademicScraper - INFO - REAL article extracted: Intel ® 64 and IA-32 Architectures Software Develo... (relevance: 1.00)
+2025-10-20 22:01:11 - RealAcademicScraper - INFO - ✓ Semantic Scholar REAL scraping completed: 10 articles (requested: 10)
+2025-10-20 22:01:13 - RealAcademicScraper - INFO - REAL CrossRef scraping for query: 'IA'
+2025-10-20 22:01:14 - RealAcademicScraper - INFO - REAL article extracted: Identification of Unknown Parameters and Orders vi...
+2025-10-20 22:01:14 - RealAcademicScraper - INFO - REAL article extracted: A realist evaluation of the implementation of a na...
+2025-10-20 22:01:14 - RealAcademicScraper - INFO - REAL article extracted: Abstract IA-19: Deconstructing metastasis...
+2025-10-20 22:01:14 - RealAcademicScraper - INFO - REAL article extracted: Nueva genética y gen-IA, ¿el status processualis c...
+2025-10-20 22:01:14 - RealAcademicScraper - INFO - REAL article extracted: Abstract IA-01: Targeting autophagy in pancreatic ...
+2025-10-20 22:01:14 - RealAcademicScraper - INFO - REAL article extracted: EVIDENCE FOR THE PRESENCE OF AN Ia MOLECULE DETERM...
+2025-10-20 22:01:14 - RealAcademicScraper - INFO - REAL article extracted: Abstract IA-05: Targeting KRAS for pancreatic canc...
+2025-10-20 22:01:14 - RealAcademicScraper - INFO - REAL article extracted: Abstract IA-12: Precision oncology for pancreatic ...
+2025-10-20 22:01:14 - RealAcademicScraper - INFO - REAL article extracted: No title...
+2025-10-20 22:01:14 - RealAcademicScraper - INFO - REAL article extracted: No title...
+2025-10-20 22:01:14 - RealAcademicScraper - INFO - ✓ CrossRef REAL scraping completed: 10 articles
+2025-10-20 22:01:14 - RealAcademicScraper - INFO - ✓ REAL multi-source scraping completed: 30 total articles

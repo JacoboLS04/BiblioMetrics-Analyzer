@@ -1,0 +1,140 @@
+
+================================================================================
+REPORTE RF1: AUTOMATIZACIÓN DE DESCARGA Y UNIFICACIÓN DE DATOS
+================================================================================
+
+Generado: 2025-10-20T22:01:14.960989
+Query de búsqueda: "IA"
+Bases de datos: acm, sage
+Tiempo de ejecución: 43.22s
+
+================================================================================
+RESUMEN DE SCRAPING
+================================================================================
+
+Artículos descargados (brutos): 60
+Artículos unificados (únicos): 30
+Duplicados detectados: 30
+Tasa de duplicación: 50.0%
+Tasa de éxito: 50.0%
+
+Artículos por base de datos:
+  • ACM_DIRECT: 30 artículos
+  • SAGE_DIRECT: 30 artículos
+
+================================================================================
+DISTRIBUCIÓN DE FUENTES
+================================================================================
+
+Total de fuentes: 1
+Fuente principal: ACM_DIRECT
+
+Detalles por fuente:
+
+  ACM_DIRECT:
+    - Artículos: 30 (100.0%)
+    - Tipo: Scraping Directo
+    - Completitud abstract: 100.0%
+    - Completitud DOI: 96.67%
+
+================================================================================
+COMPLETITUD DE CAMPOS
+================================================================================
+
+Promedio general: 97.92%
+
+Por campo:
+  title       : [████████████████████] 100.0%
+  authors     : [██████████████████  ] 93.3%
+  abstract    : [████████████████████] 100.0%
+  year        : [████████████████████] 100.0%
+  journal     : [██████████████████  ] 93.3%
+  doi         : [███████████████████ ] 96.7%
+  source      : [████████████████████] 100.0%
+  url         : [████████████████████] 100.0%
+
+================================================================================
+DISTRIBUCIÓN TEMPORAL
+================================================================================
+
+Rango temporal: 1978-2025
+Año más productivo: 2024
+
+Artículos por año:
+  1978: 1 artículos
+  1996: 1 artículos
+  2003: 1 artículos
+  2006: 2 artículos
+  2008: 1 artículos
+  2009: 2 artículos
+  2012: 1 artículos
+  2013: 1 artículos
+  2016: 1 artículos
+  2017: 2 artículos
+  2018: 2 artículos
+  2019: 2 artículos
+  2020: 4 artículos
+  2021: 2 artículos
+  2023: 1 artículos
+  2024: 5 artículos
+  2025: 1 artículos
+
+================================================================================
+MÉTRICAS DE CALIDAD
+================================================================================
+
+Longitud promedio de abstract: 815.07 caracteres
+Artículos con DOI: 29 (96.67%)
+Artículos con journal: 28 (93.33%)
+Artículos multi-autor: 20 (66.67%)
+
+================================================================================
+VALIDACIÓN RF1
+================================================================================
+
+Cumplimiento total: 99.27%
+
+✓ Automatización de descarga: COMPLETADO
+✓ Múltiples bases de datos: SÍ
+✓ Formato unificado: JSON estándar
+✓ Detección de duplicados: Similitud de títulos (95% threshold)
+
+================================================================================
+RECOMENDACIONES
+================================================================================
+1. ✓ Excelente completitud de campos (>70% en todos)
+2. ⚠️ Solo una fuente de datos: Agregar más bases para diversidad
+
+================================================================================
+ARTÍCULOS DE MUESTRA
+================================================================================
+
+1. Average Spectral Properties of Type Ia Supernova Host Galaxies...
+   Autores: Syed A Uddin, Jeremy Mould, Lifan Wang
+   Año: 2017 | Fuente: ACM_DIRECT
+   Abstract: ✓ | DOI: ✓
+
+2. Observations of Type Ia Supernovae, and Challenges for Cosmology...
+   Autores: Weidong Li, Alexei V. Filippenko
+   Año: 2003 | Fuente: ACM_DIRECT
+   Abstract: ✓ | DOI: ✓
+
+3. The Progenitors of Type Ia Supernovae...
+   Autores: Christopher J. Pritchet, D. Andrew Howell, Mark Sullivan
+   Año: 2008 | Fuente: ACM_DIRECT
+   Abstract: ✓ | DOI: ✓
+
+4. Intrinsic color diversity of nearby type Ia supernovae...
+   Autores: Noriaki Arima, Mamoru Doi, Tomoki Morokuma
+   Año: 2021 | Fuente: ACM_DIRECT
+   Abstract: ✓ | DOI: ✓
+
+5. Reconstructing the weak lensing magnification distribution of Type Ia
+  supernov...
+   Autores: Zhongxu Zhai, Yun Wang
+   Año: 2019 | Fuente: ACM_DIRECT
+   Abstract: ✓ | DOI: ✓
+
+================================================================================
+FIN DEL REPORTE RF1
+================================================================================

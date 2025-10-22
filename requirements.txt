@@ -1,0 +1,53 @@
+# Web Scraping REAL
+selenium==4.20.0
+beautifulsoup4==4.12.3
+requests==2.31.0
+requests-html==0.10.0
+rispy==1.0.0
+pybtex==0.24.0
+playwright==1.44.0
+webdriver-manager==4.0.0
+
+# Data Processing and Algorithms
+pandas==2.2.2
+numpy==1.26.4
+scikit-learn==1.4.2
+nltk==3.8.1
+spacy==3.7.4
+scipy==1.13.0
+
+# AI and NLP
+sentence-transformers==2.7.0
+openai==1.35.0
+transformers==4.42.0
+torch==2.3.1
+Levenshtein==0.25.0
+
+# Text Processing
+yake==0.4.8
+textstat==0.7.3
+rake-nltk==1.0.6
+
+# Visualization
+matplotlib==3.9.0
+seaborn==0.13.2
+plotly==5.22.0
+wordcloud==1.9.3
+reportlab==4.2.2
+kaleido==0.2.1
+
+# CLI and Utilities
+click==8.1.7
+tqdm==4.66.4
+loguru==0.7.2
+python-dotenv==1.0.1
+fuzzywuzzy==0.18.0
+python-Levenshtein==0.25.0
+
+# Country detection
+pycountry==24.6.1
+geopy==2.4.1
+
+# Enhanced performance
+lxml==4.9.3
+charset-normalizer==3.3.2

@@ -1,0 +1,20 @@
+2025-10-20 22:02:27 - EnhancedCharts - INFO - Generating frequency analysis charts from REAL data...
+2025-10-20 22:02:27 - EnhancedCharts - ERROR - Frequency charts generation failed: 'EnhancedCharts' object has no attribute '_create_predefined_terms_chart'
+2025-10-20 22:02:27 - EnhancedCharts - INFO - Generating similarity matrix heatmap...
+2025-10-20 22:02:27 - EnhancedCharts - INFO - ✓ Similarity heatmap saved: similarity_matrix_heatmap.png
+2025-10-20 22:02:27 - EnhancedCharts - INFO - Generating algorithm comparison chart from REAL similarity data...
+2025-10-20 22:02:27 - EnhancedCharts - INFO - REAL DATA - Levenshtein Distance: 6 comparisons, avg: 0.283
+2025-10-20 22:02:27 - EnhancedCharts - INFO - REAL DATA - Cosine Similarity (TF-IDF): 6 comparisons, avg: 0.376
+2025-10-20 22:02:27 - EnhancedCharts - INFO - REAL DATA - Jaccard Similarity: 6 comparisons, avg: 0.149
+2025-10-20 22:02:27 - EnhancedCharts - INFO - REAL DATA - Jaro-Winkler Distance: 6 comparisons, avg: 0.750
+2025-10-20 22:02:27 - EnhancedCharts - INFO - REAL DATA - Sentence-BERT Similarity: 6 comparisons, avg: 0.648
+2025-10-20 22:02:27 - EnhancedCharts - INFO - REAL DATA - OpenAI Embeddings Similarity: 6 comparisons, avg: 0.790
+2025-10-20 22:02:29 - EnhancedCharts - INFO - ✓ Algorithm comparison chart saved: algorithm_comparison_chart_real_data.png
+2025-10-20 22:02:29 - EnhancedCharts - INFO -   Real data algorithms: 6/6
+2025-10-20 22:02:29 - EnhancedCharts - INFO - Generating clustering quality chart...
+2025-10-20 22:02:29 - EnhancedCharts - INFO - ✓ Clustering quality chart saved: clustering_quality_analysis.png
+2025-10-20 22:02:29 - EnhancedCharts - INFO - Generating comprehensive dashboard...
+2025-10-20 22:02:31 - EnhancedCharts - INFO - ✅ Comprehensive dashboard saved: comprehensive_dashboard.png
+2025-10-20 22:02:32 - EnhancedCharts - INFO - ✓ Most frequent terms chart (REAL data): most_frequent_terms_real.png
+2025-10-20 22:02:32 - EnhancedCharts - INFO - Generating authors by country chart from REAL data...
+2025-10-20 22:02:32 - EnhancedCharts - ERROR - Authors by country chart failed: 'EnhancedCharts' object has no attribute '_infer_country_from_article'

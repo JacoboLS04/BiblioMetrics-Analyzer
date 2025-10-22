@@ -1,0 +1,151 @@
+{
+  "requirement": "RF2 - Análisis de Similitud",
+  "timestamp": "2025-10-20T22:02:17.334700",
+  "summary": {
+    "total_comparisons": 6,
+    "algorithms_used": 6,
+    "avg_similarity": 0.3759015922405317
+  },
+  "algorithm_performance": {
+    "Levenshtein Distance": {
+      "avg_score": 0.2831175737656999,
+      "min_score": 0.2772585669781932,
+      "max_score": 0.28982456140350876,
+      "comparisons": 6
+    },
+    "Cosine Similarity (TF-IDF)": {
+      "avg_score": 0.3759015922405317,
+      "min_score": 0.2592663196483427,
+      "max_score": 0.4676818425986459,
+      "comparisons": 6
+    },
+    "Jaccard Similarity": {
+      "avg_score": 0.1489434822698987,
+      "min_score": 0.11666666666666667,
+      "max_score": 0.18235294117647058,
+      "comparisons": 6
+    },
+    "Jaro-Winkler Distance": {
+      "avg_score": 0.750327447036874,
+      "min_score": 0.7106931461060579,
+      "max_score": 0.787007803371532,
+      "comparisons": 6
+    },
+    "Sentence-BERT Similarity": {
+      "avg_score": 0.6476995249589285,
+      "min_score": 0.5973076224327087,
+      "max_score": 0.7113226652145386,
+      "comparisons": 6
+    },
+    "OpenAI Embeddings Similarity": {
+      "avg_score": 0.7904623448848724,
+      "min_score": 0.645649254322052,
+      "max_score": 0.8671849966049194,
+      "comparisons": 6
+    }
+  },
+  "comparison_details": [
+    {
+      "article_1_id": 0,
+      "article_2_id": 1,
+      "article_1_title": "Average Spectral Properties of Type Ia Supernova H...",
+      "article_2_title": "Observations of Type Ia Supernovae, and Challenges...",
+      "query_context": "IA",
+      "source_1": "ACM_DIRECT",
+      "source_2": "ACM_DIRECT",
+      "year_1": 2017,
+      "year_2": 2003,
+      "Levenshtein Distance": 0.2891228070175439,
+      "Cosine Similarity (TF-IDF)": 0.35661299092412346,
+      "Jaccard Similarity": 0.11666666666666667,
+      "Jaro-Winkler Distance": 0.724872612994039,
+      "Sentence-BERT Similarity": 0.5973076224327087,
+      "OpenAI Embeddings Similarity": 0.645649254322052
+    },
+    {
+      "article_1_id": 0,
+      "article_2_id": 2,
+      "article_1_title": "Average Spectral Properties of Type Ia Supernova H...",
+      "article_2_title": "The Progenitors of Type Ia Supernovae...",
+      "query_context": "IA",
+      "source_1": "ACM_DIRECT",
+      "source_2": "ACM_DIRECT",
+      "year_1": 2017,
+      "year_2": 2008,
+      "Levenshtein Distance": 0.2807017543859649,
+      "Cosine Similarity (TF-IDF)": 0.38425931910031136,
+      "Jaccard Similarity": 0.18235294117647058,
+      "Jaro-Winkler Distance": 0.7106931461060579,
+      "Sentence-BERT Similarity": 0.6458034515380859,
+      "OpenAI Embeddings Similarity": 0.8133456707000732
+    },
+    {
+      "article_1_id": 0,
+      "article_2_id": 3,
+      "article_1_title": "Average Spectral Properties of Type Ia Supernova H...",
+      "article_2_title": "Intrinsic color diversity of nearby type Ia supern...",
+      "query_context": "IA",
+      "source_1": "ACM_DIRECT",
+      "source_2": "ACM_DIRECT",
+      "year_1": 2017,
+      "year_2": 2021,
+      "Levenshtein Distance": 0.28982456140350876,
+      "Cosine Similarity (TF-IDF)": 0.2592663196483427,
+      "Jaccard Similarity": 0.12698412698412698,
+      "Jaro-Winkler Distance": 0.7351324972373711,
+      "Sentence-BERT Similarity": 0.6710320115089417,
+      "OpenAI Embeddings Similarity": 0.8671849966049194
+    },
+    {
+      "article_1_id": 1,
+      "article_2_id": 2,
+      "article_1_title": "Observations of Type Ia Supernovae, and Challenges...",
+      "article_2_title": "The Progenitors of Type Ia Supernovae...",
+      "query_context": "IA",
+      "source_1": "ACM_DIRECT",
+      "source_2": "ACM_DIRECT",
+      "year_1": 2003,
+      "year_2": 2008,
+      "Levenshtein Distance": 0.2772585669781932,
+      "Cosine Similarity (TF-IDF)": 0.46694322397805277,
+      "Jaccard Similarity": 0.1656441717791411,
+      "Jaro-Winkler Distance": 0.787007803371532,
+      "Sentence-BERT Similarity": 0.6573466062545776,
+      "OpenAI Embeddings Similarity": 0.8146085143089294
+    },
+    {
+      "article_1_id": 1,
+      "article_2_id": 3,
+      "article_1_title": "Observations of Type Ia Supernovae, and Challenges...",
+      "article_2_title": "Intrinsic color diversity of nearby type Ia supern...",
+      "query_context": "IA",
+      "source_1": "ACM_DIRECT",
+      "source_2": "ACM_DIRECT",
+      "year_1": 2003,
+      "year_2": 2021,
+      "Levenshtein Distance": 0.2780898876404494,
+      "Cosine Similarity (TF-IDF)": 0.4676818425986459,
+      "Jaccard Similarity": 0.15428571428571428,
+      "Jaro-Winkler Distance": 0.7832205504813127,
+      "Sentence-BERT Similarity": 0.7113226652145386,
+      "OpenAI Embeddings Similarity": 0.7611939907073975
+    },
+    {
+      "article_1_id": 2,
+      "article_2_id": 3,
+      "article_1_title": "The Progenitors of Type Ia Supernovae...",
+      "article_2_title": "Intrinsic color diversity of nearby type Ia supern...",
+      "query_context": "IA",
+      "source_1": "ACM_DIRECT",
+      "source_2": "ACM_DIRECT",
+      "year_1": 2008,
+      "year_2": 2021,
+      "Levenshtein Distance": 0.2837078651685393,
+      "Cosine Similarity (TF-IDF)": 0.32064585719371375,
+      "Jaccard Similarity": 0.14772727272727273,
+      "Jaro-Winkler Distance": 0.7610380720309315,
+      "Sentence-BERT Similarity": 0.603384792804718,
+      "OpenAI Embeddings Similarity": 0.840791642665863
+    }
+  ]
+}

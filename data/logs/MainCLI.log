@@ -1,0 +1,49 @@
+2025-10-20 22:00:31 - MainCLI - INFO - STARTING ENHANCED BIBLIOMETRIC ANALYSIS PIPELINE...
+2025-10-20 22:00:31 - MainCLI - INFO - Query: 'IA' (REAL DATA EXTRACTION)
+2025-10-20 22:00:31 - MainCLI - INFO - Databases: acm,sage
+2025-10-20 22:00:31 - MainCLI - INFO - Max results per database: 10
+2025-10-20 22:00:31 - MainCLI - INFO - Quick mode: ON
+2025-10-20 22:00:31 - MainCLI - INFO - Export all formats: ON
+2025-10-20 22:00:31 - MainCLI - INFO - === STAGE 1: ENHANCED REAL DATA EXTRACTION ===
+2025-10-20 22:00:31 - MainCLI - INFO - === STAGE 1: REAL ACADEMIC DATA EXTRACTION ===
+2025-10-20 22:00:31 - MainCLI - INFO - Query: 'IA' (REAL SEARCH - NO ARTIFICIAL DATA)
+2025-10-20 22:00:31 - MainCLI - INFO - Databases: acm,sage
+2025-10-20 22:00:31 - MainCLI - INFO - REAL SEARCH QUERY: 'IA' - This query will be used for REAL data extraction
+2025-10-20 22:00:31 - MainCLI - INFO - DIRECT ACM scraping for query: 'IA'
+2025-10-20 22:00:35 - MainCLI - INFO - Using direct ACM Digital Library scraper
+2025-10-20 22:00:52 - MainCLI - INFO - SUCCESS ACM DIRECT: 30 articles extracted
+2025-10-20 22:00:52 - MainCLI - INFO - DIRECT sample: 'Average Spectral Properties of Type Ia Supernova Host Galaxi...'
+2025-10-20 22:00:52 - MainCLI - INFO - Direct source: ACM_DIRECT
+2025-10-20 22:00:52 - MainCLI - INFO - DIRECT SAGE scraping for query: 'IA'
+2025-10-20 22:00:57 - MainCLI - INFO - Using direct SAGE Journals scraper
+2025-10-20 22:01:14 - MainCLI - INFO - SUCCESS SAGE DIRECT: 30 articles extracted
+2025-10-20 22:01:14 - MainCLI - INFO - DIRECT sample: 'Average Spectral Properties of Type Ia Supernova Host Galaxi...'
+2025-10-20 22:01:14 - MainCLI - INFO - Direct source: SAGE_DIRECT
+2025-10-20 22:01:14 - MainCLI - INFO - QUERY VALIDATION: 60/60 articles relevant to 'IA'
+2025-10-20 22:01:14 - MainCLI - INFO - === STAGE 2: DATA UNIFICATION & VALIDATION ===
+2025-10-20 22:01:14 - MainCLI - INFO - Multi-Database Results:
+2025-10-20 22:01:14 - MainCLI - INFO -    - Total scraped from all DBs: 60 articles
+2025-10-20 22:01:14 - MainCLI - INFO -    - After deduplication: 30 unique articles
+2025-10-20 22:01:14 - MainCLI - INFO -    - Cross-database duplicates: 30 articles
+2025-10-20 22:01:14 - MainCLI - INFO - DETAILED Source Distribution:
+2025-10-20 22:01:14 - MainCLI - INFO -    - ACM_DIRECT: 30 articles (100.0%) [DIRECT]
+2025-10-20 22:01:14 - MainCLI - INFO - Generating RF1 comprehensive report...
+2025-10-20 22:01:14 - MainCLI - INFO - SUCCESS: RF1 Report generated: RF1_Scraping_Report_20251020_220114.json
+2025-10-20 22:01:14 - MainCLI - INFO - MULTI-DATABASE SCRAPING COMPLETED!
+2025-10-20 22:01:14 - MainCLI - INFO - Unified data saved: C:\Users\jacoh\Desktop\UNIVERSIDAD 2025-2\PROYECTO ANALISIS FINAL V\data\processed\unified_data_20251020_220114.json
+2025-10-20 22:01:14 - MainCLI - INFO - Duplicates log: C:\Users\jacoh\Desktop\UNIVERSIDAD 2025-2\PROYECTO ANALISIS FINAL V\data\processed\duplicates_removed_20251020_220114.json
+2025-10-20 22:01:14 - MainCLI - INFO - Total execution time: 43.2s
+2025-10-20 22:01:14 - MainCLI - INFO - Processing rate: 0.7 articles/second
+2025-10-20 22:01:17 - MainCLI - INFO - Ensuring RF1 report exists...
+2025-10-20 22:01:17 - MainCLI - INFO - === STAGE 2: SIMILARITY ANALYSIS (QUERY-SPECIFIC) ===
+2025-10-20 22:02:17 - MainCLI - INFO - Generating RF2 report...
+2025-10-20 22:02:17 - MainCLI - INFO - === STAGE 3: FREQUENCY ANALYSIS (QUERY-SPECIFIC) ===
+2025-10-20 22:02:18 - MainCLI - INFO - Generating RF3 report...
+2025-10-20 22:02:18 - MainCLI - INFO - === STAGE 4: HIERARCHICAL CLUSTERING (QUERY-SPECIFIC) ===
+2025-10-20 22:02:21 - MainCLI - INFO - Generating RF4 report...
+2025-10-20 22:02:21 - MainCLI - INFO - === STAGE 5: QUERY-SPECIFIC VISUALIZATIONS ===
+2025-10-20 22:02:24 - MainCLI - INFO - Generating PDF export...
+2025-10-20 22:02:27 - MainCLI - INFO - === COMPLEMENTARY CHARTS ===
+2025-10-20 22:02:32 - MainCLI - INFO - Generating RF5 report...
+2025-10-20 22:02:32 - MainCLI - INFO - === STAGE 6: MASTER REPORT GENERATION ===
+2025-10-20 22:02:32 - MainCLI - INFO - Complete pipeline finished in 120.9s

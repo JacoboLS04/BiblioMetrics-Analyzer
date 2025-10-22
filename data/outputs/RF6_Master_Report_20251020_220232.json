@@ -1,0 +1,93 @@
+{
+  "requirement": "RF6 - Pipeline Completo",
+  "timestamp": "20251020_220232",
+  "resumen_ejecutivo": {
+    "estado_general": "COMPLETADO EXITOSAMENTE",
+    "requerimientos_completados": 5,
+    "total_archivos_generados": 18,
+    "tiempo_ejecucion": "Completado en esta sesión"
+  },
+  "reportes_individuales": {
+    "RF1": "C:\\Users\\jacoh\\Desktop\\UNIVERSIDAD 2025-2\\PROYECTO ANALISIS FINAL V\\data\\outputs\\RF1_Scraping_Report_20251020_220114.txt",
+    "RF2": "C:\\Users\\jacoh\\Desktop\\UNIVERSIDAD 2025-2\\PROYECTO ANALISIS FINAL V\\data\\outputs\\RF2_Similarity_Report_20251020_220217.json",
+    "RF3": "C:\\Users\\jacoh\\Desktop\\UNIVERSIDAD 2025-2\\PROYECTO ANALISIS FINAL V\\data\\outputs\\RF3_Frequency_Report_20251020_220218.json",
+    "RF4": "C:\\Users\\jacoh\\Desktop\\UNIVERSIDAD 2025-2\\PROYECTO ANALISIS FINAL V\\data\\outputs\\RF4_Clustering_Report_20251020_220221.json",
+    "RF5": "C:\\Users\\jacoh\\Desktop\\UNIVERSIDAD 2025-2\\PROYECTO ANALISIS FINAL V\\data\\outputs\\RF5_Visualization_Report_20251020_220232.json"
+  },
+  "archivos_generados": {
+    "datos_procesados": [
+      {
+        "archivo": "RF1_Scraping_Report_20251020_220114.json",
+        "tamaño_kb": "N/A"
+      },
+      {
+        "archivo": "RF2_Similarity_Report_20251020_220217.json",
+        "tamaño_kb": "N/A"
+      },
+      {
+        "archivo": "RF3_Frequency_Report_20251020_220218.json",
+        "tamaño_kb": "N/A"
+      },
+      {
+        "archivo": "RF4_Clustering_Report_20251020_220221.json",
+        "tamaño_kb": "N/A"
+      },
+      {
+        "archivo": "RF5_Visualization_Report_20251020_220232.json",
+        "tamaño_kb": "N/A"
+      }
+    ],
+    "visualizaciones": [
+      {
+        "archivo": "algorithm_comparison_chart_real_data.png",
+        "tamaño_kb": "N/A"
+      },
+      {
+        "archivo": "clustering_quality_analysis.png",
+        "tamaño_kb": "N/A"
+      },
+      {
+        "archivo": "comprehensive_dashboard.png",
+        "tamaño_kb": "N/A"
+      },
+      {
+        "archivo": "dendrogram_average_linkage.png",
+        "tamaño_kb": "N/A"
+      },
+      {
+        "archivo": "dendrogram_complete_linkage.png",
+        "tamaño_kb": "N/A"
+      },
+      {
+        "archivo": "dendrogram_single_linkage.png",
+        "tamaño_kb": "N/A"
+      },
+      {
+        "archivo": "dynamic_wordcloud.png",
+        "tamaño_kb": "N/A"
+      },
+      {
+        "archivo": "geographic_heatmap_first_authors_simple.png",
+        "tamaño_kb": "N/A"
+      },
+      {
+        "archivo": "most_frequent_terms_real.png",
+        "tamaño_kb": "N/A"
+      },
+      {
+        "archivo": "similarity_matrix_heatmap.png",
+        "tamaño_kb": "N/A"
+      },
+      {
+        "archivo": "temporal_timeline_by_journal.png",
+        "tamaño_kb": "N/A"
+      }
+    ],
+    "reportes": [
+      {
+        "archivo": "required_charts_export_20251020_220224.pdf",
+        "tamaño_kb": "N/A"
+      }
+    ]
+  }
+}

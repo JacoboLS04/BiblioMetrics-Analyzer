@@ -1,0 +1,18 @@
+2025-10-20 22:02:18 - HierarchicalClustering - INFO - Starting hierarchical clustering on 30 articles
+2025-10-20 22:02:18 - HierarchicalClustering - INFO - Extracted 18 valid abstracts
+2025-10-20 22:02:18 - HierarchicalClustering - INFO - Vectorizing abstracts using TF-IDF...
+2025-10-20 22:02:18 - HierarchicalClustering - INFO - TF-IDF matrix shape: (18, 360)
+2025-10-20 22:02:18 - HierarchicalClustering - INFO - Computing cosine distance matrix...
+2025-10-20 22:02:18 - HierarchicalClustering - INFO - Applying single linkage...
+2025-10-20 22:02:18 - HierarchicalClustering - INFO - ✓ Single linkage clustering completed
+2025-10-20 22:02:18 - HierarchicalClustering - ERROR - Coherence evaluation failed: sparse array length is ambiguous; use getnnz() or shape[0]
+2025-10-20 22:02:19 - HierarchicalClustering - INFO - ✓ Enhanced dendrogram saved: C:\Users\jacoh\Desktop\UNIVERSIDAD 2025-2\PROYECTO ANALISIS FINAL V\data\outputs\dendrogram_single_linkage.png
+2025-10-20 22:02:19 - HierarchicalClustering - INFO - Applying complete linkage...
+2025-10-20 22:02:19 - HierarchicalClustering - INFO - ✓ Complete linkage clustering completed
+2025-10-20 22:02:19 - HierarchicalClustering - ERROR - Coherence evaluation failed: sparse array length is ambiguous; use getnnz() or shape[0]
+2025-10-20 22:02:20 - HierarchicalClustering - INFO - ✓ Enhanced dendrogram saved: C:\Users\jacoh\Desktop\UNIVERSIDAD 2025-2\PROYECTO ANALISIS FINAL V\data\outputs\dendrogram_complete_linkage.png
+2025-10-20 22:02:20 - HierarchicalClustering - INFO - Applying average linkage...
+2025-10-20 22:02:20 - HierarchicalClustering - INFO - ✓ Average linkage clustering completed
+2025-10-20 22:02:20 - HierarchicalClustering - ERROR - Coherence evaluation failed: sparse array length is ambiguous; use getnnz() or shape[0]
+2025-10-20 22:02:21 - HierarchicalClustering - INFO - ✓ Enhanced dendrogram saved: C:\Users\jacoh\Desktop\UNIVERSIDAD 2025-2\PROYECTO ANALISIS FINAL V\data\outputs\dendrogram_average_linkage.png
+2025-10-20 22:02:21 - HierarchicalClustering - INFO - ✓ Best clustering method: single
